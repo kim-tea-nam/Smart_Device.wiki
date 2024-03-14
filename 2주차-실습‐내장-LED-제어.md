@@ -3,6 +3,8 @@
 
 * ESP32 연결
 
+* 내장 LED 점멸 실습
+
 # 아두이노 IDE 설치
 [아두이노 IDE](https://www.arduino.cc/en/software)
 
@@ -35,7 +37,7 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 
 <img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/8f63ede6-bd76-405c-8979-35b4b3bd55d4" width="1000px" height="500px"></img><br/>
 
-
+# 내장 LED 점멸 실습
 
 
 
