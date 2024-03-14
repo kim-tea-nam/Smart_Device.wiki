@@ -66,11 +66,17 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 그리고 장치 관리자에 들어가서 cp210x USB 찾아 우클릭하고 드라이버 업데이트를 눌러준다. 그러면 위 사진처럼 드라이버 찾아보기가 나오는데 저것을 누른다.
 
 <img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/64548a03-0df4-4e7d-be67-adee087e7cc4" width="700px" height="500px"></img><br/>
+
 그다음 우리가 압축을 풀어던 곳에 경로를 밑줄 친곳에 넣어 주면된다.
-설치를 완벽하게 끝냈다면 아두이노IDE에 들어가 포트를 다시 설정하고 실행해본다면 정상적으로 작동할 것이다.
+설치를 완벽하게 끝냈다면 아두이노 IDE에 들어가 포트를 다시 설정하고 실행해 보자.
+
+<img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/cb0727a4-433b-4dd0-a4b2-cce9bfe8df40" width="700px" height="500px"></img><br/>
+
+다시 실행해 보면 connecting.... 이라고 나온다. 그럼 ESP32에 BOOT버튼 2초 이상 누르면 업로드가 된다.
 
 
 
+https://github.com/kim-tea-nam/Smart_Device/assets/63178138/a54a78c2-9df0-4e99-8854-32a06ef3b7a9
 
 
 
