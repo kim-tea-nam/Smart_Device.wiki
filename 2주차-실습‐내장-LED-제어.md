@@ -49,7 +49,15 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 
 <img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/557ee4de-64aa-48ab-8f5b-f9a7f460dd2d" width="1000px" height="500px"></img><br/>
 
-왜 그런지 찾아보니 ESP32에 내장 LED가 초기화가 안되서 오류메세지가 나온 것이다. 위 사진은 추가한 코드다.
+왜 그런지 찾아보니 ESP32에 내장 LED가 초기화가 안돼서 오류 메세지가 나온 것이다. 위 사진은 추가한 코드다.
+2로 초기화한 이유는 내장 LED번호가 2이기 때문이다.
+
+<img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/de39a714-d481-4a0b-8a95-8dbdc9d3d8f1" width="500px" height="100px"></img><br/>
+
+다시 컴파일을 했는데 또 다른 오류 메세지가 나왔다.
+
+
+
 
 
 
