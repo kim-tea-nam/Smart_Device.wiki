@@ -43,7 +43,8 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 
 <img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/557ee4de-64aa-48ab-8f5b-f9a7f460dd2d" width="1000px" height="500px"></img><br/>
 
-
+나는 Blink 예제에 (int LED_BUILTIN = 2;) <- 이 코드가 없어서 계속 오류가 났다. 
+찾아보니 내장 LED 번호가 2라고 한다. 그래서 2로 초기화를 해준 것 같다.
 
 
 
