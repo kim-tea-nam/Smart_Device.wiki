@@ -45,11 +45,11 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 <img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/866175db-6e56-43cd-a599-c3b0d188d12b" width="500px" height="100px"></img><br/>
 
 나는 Blink 예제에 (int LED_BUILTIN = 2;) <- 이 코드가 없어서 계속 오류가 났다. 
-
+오류 메세지를 보면 이 scope에 LED_BUILTIN이 선언되지 않았다고 나와있다.
 
 <img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/557ee4de-64aa-48ab-8f5b-f9a7f460dd2d" width="1000px" height="500px"></img><br/>
 
-
+왜 그런지 찾아보니 ESP32에 내장 LED가 초기화가 안되서 오류메세지가 나온 것이다. 위 사진은 추가한 코드다.
 
 
 
