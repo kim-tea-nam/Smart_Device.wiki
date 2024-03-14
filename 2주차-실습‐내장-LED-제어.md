@@ -40,6 +40,7 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 # 내장 LED 점멸 실습
 
 아두이노 IDE에서 파일 -> 예제 -> 01.basics -> Blink로 들어가기
+
 <img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/f1bf6731-88a0-4313-a197-aec7883c92d4" width="1000px" height="500px"></img><br/>
 
 <img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/866175db-6e56-43cd-a599-c3b0d188d12b" width="500px" height="100px"></img><br/>
