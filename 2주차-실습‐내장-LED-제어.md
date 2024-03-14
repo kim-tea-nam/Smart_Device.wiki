@@ -5,6 +5,8 @@
 
 * 내장 LED 점멸 실습
 
+* 후기
+
 # 아두이노 IDE 설치
 설치 하는 곳 : [아두이노 IDE](https://www.arduino.cc/en/software)
 
@@ -77,5 +79,16 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 https://github.com/kim-tea-nam/Smart_Device/assets/63178138/a54a78c2-9df0-4e99-8854-32a06ef3b7a9
 
 업로드가 됐다면 ESP32에 LED가 점멸 되는지 확인하면 된다.
+
+# 후기
+일단은 오류가 있어서 다행이라는 생각이 든다. 왜냐하면 오류가 없었다면 저 코드들에 의미를 모르고 지나쳤을 것 같은 생각이 든다. 그리고 오류를 해결해 보면서 더 깊게 공부해보는 시간을 가질 수 있었다.
+
+
+
+
+
+
+
+
 
 
