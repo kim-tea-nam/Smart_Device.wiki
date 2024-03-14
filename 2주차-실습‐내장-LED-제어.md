@@ -6,7 +6,7 @@
 * 내장 LED 점멸 실습
 
 # 아두이노 IDE 설치
-[아두이노 IDE](https://www.arduino.cc/en/software)
+설치 하는 곳 : [아두이노 IDE](https://www.arduino.cc/en/software)
 
 <img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/129d2de0-d9d6-4b04-ab28-7118f37ac6cb" width="1000px" height="500px"></img><br/>
 
