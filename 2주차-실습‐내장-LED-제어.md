@@ -54,14 +54,19 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 
 <img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/de39a714-d481-4a0b-8a95-8dbdc9d3d8f1" width="500px" height="200px"></img><br/>
 
-다시 컴파일을 했는데 또 다른 오류 메세지가 나왔다.
+다시 컴파일을 했는데 또 다른 오류 메세지가 나왔다.이 오류 메세지가 나오면 포트를 확인해 봐야 한다. 
+일단 
+[https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads) 여기에 들어가서 
 
-<img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/83591ecf-af04-4497-bf01-63644b34aecb" width="500px" height="200px"></img><br/>
+<img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/83591ecf-af04-4497-bf01-63644b34aecb" width="700px" height="500px"></img><br/>
+위 사진처럼 다운로드에 들어가 파일을 다운 받아야한다. 다운로드 받고 파일 압축을 풀어준다.
 
-<img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/e8f42c80-e744-4490-8c97-13a1b3df8c40" width="500px" height="200px"></img><br/>
+<img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/e8f42c80-e744-4490-8c97-13a1b3df8c40" width="700px" height="500px"></img><br/>
+그리고 장치 관리자에 들어가서 cp210x USB 찾아 우클릭하고 드라이버 업데이트를 눌러준다. 그러면 위 사진처럼 드라이버 찾아보기가 나오는데 저것을 누른다.
 
-<img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/64548a03-0df4-4e7d-be67-adee087e7cc4" width="500px" height="200px"></img><br/>
-
+<img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/64548a03-0df4-4e7d-be67-adee087e7cc4" width="700px" height="500px"></img><br/>
+그다음 우리가 압축을 풀어던 곳에 경로를 밑줄 친곳에 넣어 주면된다.
+설치를 완벽하게 끝냈다면 아두이노IDE에 들어가 포트를 다시 설정하고 실행해본다면 정상적으로 작동할 것이다.
 
 
 
