@@ -23,6 +23,23 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 
 <img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/919459e9-5d31-4e99-9825-524fa2e6e336" width="1000px" height="500px"></img><br/>
 
+컴퓨터와 ESP32를 USB케이블로 연결하고 다음과 같이 세팅한다.
+
+<img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/85e856ff-3087-45fb-9d6b-df8ae77f8439" width="1000px" height="500px"></img><br/>
+
+알수없음 COM1을 누르고
+
+<img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/0e387a99-b11d-4aa0-b4dd-e024574d0849" width="1000px" height="500px"></img><br/>
+
+위와 같은 창에서 ESP32 Dev Module을 선택해준다.
+
+<img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/8f63ede6-bd76-405c-8979-35b4b3bd55d4" width="1000px" height="500px"></img><br/>
+
+
+
+
+
+
 
 
 
