@@ -70,14 +70,12 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 그다음 우리가 압축을 풀어던 곳에 경로를 밑줄 친곳에 넣어 주면된다.
 설치를 완벽하게 끝냈다면 아두이노 IDE에 들어가 포트를 다시 설정하고 실행해 보자.
 
-<img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/cb0727a4-433b-4dd0-a4b2-cce9bfe8df40" width="700px" height="500px"></img><br/>
+<img src="https://github.com/kim-tea-nam/Smart_Device/assets/63178138/cb0727a4-433b-4dd0-a4b2-cce9bfe8df40" width="700px" height="200px"></img><br/>
 
 다시 실행해 보면 connecting.... 이라고 나온다. 그럼 ESP32에 BOOT버튼 2초 이상 누르면 업로드가 된다.
 
-
-
 https://github.com/kim-tea-nam/Smart_Device/assets/63178138/a54a78c2-9df0-4e99-8854-32a06ef3b7a9
 
-
+업로드가 됐다면 ESP32에 LED가 점멸 되는지 확인하면 된다.
 
 
