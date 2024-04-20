@@ -8,3 +8,5 @@
 [4주차 실습 - 블루투스 통신](https://github.com/kim-tea-nam/Smart_Device/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5-%E2%80%90-%EB%B8%94%EB%A3%A8%ED%88%AC%EC%8A%A4-%ED%86%B5%EC%8B%A0)
 <br>
 [5주차 실습 -  간단한 웹 서버 구현](https://github.com/kim-tea-nam/Smart_Device/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5)
+
+[6주차 실습 - 간단한 웹 서버 구현2](https://github.com/kim-tea-nam/Smart_Device/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5)
