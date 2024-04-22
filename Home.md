@@ -10,4 +10,4 @@
 
 [5주차 실습 -  간단한 웹 서버 구현](https://github.com/kim-tea-nam/Smart_Device/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5)
 
-[6주차 실습 - 간단한 웹 서버 구현2](https://github.com/kim-tea-nam/Smart_Device/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5)
+[7주차 실습 - 간단한 웹 서버 구현2](https://github.com/kim-tea-nam/Smart_Device/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5)
