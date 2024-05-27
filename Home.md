@@ -22,4 +22,4 @@
 
 [11주차 실습 - Firebase](https://github.com/kim-tea-nam/Smart_Device/wiki/11%EC%A3%BC%EC%B0%A8)
 
-[12주차 - Arduino Cloud](https://github.com/kim-tea-nam/Smart_Device/wiki/12%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5)
+[12주차 - Arduino IoT Cloud](https://github.com/kim-tea-nam/Smart_Device/wiki/12%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5)
