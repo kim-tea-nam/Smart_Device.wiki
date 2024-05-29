@@ -20,6 +20,8 @@
 
 [10주차 실습 - MQTT를 활용한 실습](https://github.com/kim-tea-nam/Smart_Device/wiki/9%EC%A3%BC%EC%B0%A8)
 
+[10주차 실습](https://github.com/kim-tea-nam/Smart_Device/wiki/10%EC%A3%BC%EC%B0%A8)
+
 [11주차 실습 - Firebase](https://github.com/kim-tea-nam/Smart_Device/wiki/11%EC%A3%BC%EC%B0%A8)
 
 [12주차 - Arduino IoT Cloud](https://github.com/kim-tea-nam/Smart_Device/wiki/12%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5)
