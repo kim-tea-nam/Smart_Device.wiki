@@ -18,9 +18,7 @@
 
 <h1>9주차~15주차(기말고사)</h1>
 
-[10주차 실습 - MQTT를 활용한 실습](https://github.com/kim-tea-nam/Smart_Device/wiki/9%EC%A3%BC%EC%B0%A8)
-
-[10주차 실습](https://github.com/kim-tea-nam/Smart_Device/wiki/10%EC%A3%BC%EC%B0%A8)
+[10주차 실습 - MQTT를 활용한 실습](https://github.com/kim-tea-nam/Smart_Device/wiki/10%EC%A3%BC%EC%B0%A8)
 
 [11주차 실습 - Firebase](https://github.com/kim-tea-nam/Smart_Device/wiki/11%EC%A3%BC%EC%B0%A8)
 
