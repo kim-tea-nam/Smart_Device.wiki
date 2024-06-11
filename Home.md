@@ -26,4 +26,4 @@
 
 [14주차 실습 - oAuth](https://github.com/kim-tea-nam/Smart_Device/wiki/14%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5)
 
-[보강주차 실습 6주차 IoT 디바이스](https://github.com/kim-tea-nam/Smart_Device/wiki/6%EC%A3%BC%EC%B0%A8-IoT-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4)
+[보강주 실습 6주차 IoT 디바이스](https://github.com/kim-tea-nam/Smart_Device/wiki/6%EC%A3%BC%EC%B0%A8-IoT-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4)
