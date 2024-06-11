@@ -10,8 +10,6 @@
 
 [5주차 실습 -  간단한 웹 서버 구현](https://github.com/kim-tea-nam/Smart_Device/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5)
 
-[6주차 IoT 디바이스](https://github.com/kim-tea-nam/Smart_Device/wiki/6%EC%A3%BC%EC%B0%A8-IoT-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4)
-
 [7주차 실습 - 간단한 웹 서버 구현2](https://github.com/kim-tea-nam/Smart_Device/wiki/7%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5)
 
 [8주차 - 집에서 웹서버 운영하기](https://github.com/kim-tea-nam/Smart_Device/wiki/8%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5-%E2%80%90-%EC%A7%91%EC%97%90%EC%84%9C-%EC%84%9C%EB%B2%84-%EC%9A%B4%EC%98%81)
@@ -27,3 +25,5 @@
 [13주차 실습 - open API](https://github.com/kim-tea-nam/Smart_Device/wiki/13%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5)
 
 [14주차 실습 - oAuth](https://github.com/kim-tea-nam/Smart_Device/wiki/14%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5)
+
+[6주차 IoT 디바이스(보강주)](https://github.com/kim-tea-nam/Smart_Device/wiki/6%EC%A3%BC%EC%B0%A8-IoT-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4)
