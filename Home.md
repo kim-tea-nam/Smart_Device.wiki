@@ -26,4 +26,4 @@
 
 [13주차 실습 - open API](https://github.com/kim-tea-nam/Smart_Device/wiki/13%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5)
 
-[14주차 실습 - ](https://github.com/kim-tea-nam/Smart_Device/wiki/14%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5)
+[14주차 실습 - oAuth](https://github.com/kim-tea-nam/Smart_Device/wiki/14%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5)
