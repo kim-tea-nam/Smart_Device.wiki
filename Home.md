@@ -28,4 +28,4 @@
 
 [14주차 실습 - oAuth](https://github.com/kim-tea-nam/Smart_Device/wiki/14%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5)
 
-
+[보강주 실습 - JSON](https://github.com/kim-tea-nam/Smart_Device/wiki/%EB%B3%B4%EA%B0%95%EC%A3%BC-%EC%8B%A4%EC%8A%B5)
